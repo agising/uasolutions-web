@@ -6,7 +6,13 @@ Publiceras med GitHub Pages och nås på https://uasolutions.se. Allt som `git p
 ## Filer
 - `index.html` – hela sidan och allt innehåll (en enda sida med sektioner)
 - `style.css` – utseende; färger och typsnitt ligger i `:root` överst
-- `bilder/` – webboptimerade bilder (max ~1400 px, JPEG kvalitet ~80). `bilder/original/` innehåller originalfiler och används inte av sidan.
+- `bilder/` – webboptimerade bilder (max ~1400 px, JPEG kvalitet ~80). `bilder/original/` innehåller originalfiler, används inte av sidan och är undantagen i `.gitignore` (publiceras inte).
+
+## Ny bild
+1. Originalet (t.ex. .heic från iPhone) läggs i `bilder/original/`.
+2. Gör en webbversion i `bilder/` med beskrivande filnamn (gemener, bindestreck): JPEG, max 1400 px på längsta sidan, kvalitet ~80, rätt rotation.
+3. **Ta alltid bort all metadata (EXIF, särskilt GPS-position)** från webbversionen och kontrollera efteråt att ingen GPS-data finns kvar. `sips` räcker inte – använd t.ex. Python/Pillow (spara utan exif) eller `exiftool -all= fil.jpg`.
+4. Lägg in bilden i `index.html` med beskrivande `alt`-text på svenska samt `width`/`height`.
 - `CNAME` – (läggs till när domänen kopplas) innehåller `uasolutions.se`
 
 ## Sektioner i index.html (i ordning)

@@ -1,1 +1,4 @@
 .DS_Store
+
+# Originalbilder (kan innehålla GPS-data) publiceras inte
+bilder/original/
