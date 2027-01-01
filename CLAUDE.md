@@ -14,8 +14,6 @@ Publiceras med GitHub Pages och nås på https://uasolutions.se. Allt som `git p
 3. **Ta alltid bort all metadata (EXIF, särskilt GPS-position)** från webbversionen och kontrollera efteråt att ingen GPS-data finns kvar. `sips` räcker inte – använd t.ex. Python/Pillow (spara utan exif) eller `exiftool -all= fil.jpg`.
 4. Lägg in bilden i `index.html` med beskrivande `alt`-text på svenska samt `width`/`height`.
 - `CNAME` – (läggs till när domänen kopplas) innehåller `uasolutions.se`
-- `bilder/signature-icon.png` – ikonen (vit på gult) som e-postsignaturen länkar till: `https://uasolutions.se/bilder/signature-icon.png`. Byt inte namn eller flytta den.
-- `wp-content/uploads/2023/09/white_icon_color2_background.png` – **ta inte bort.** Samma ikon på den gamla WordPress-adressen, så att logotypen fortfarande visas i e-post som skickats med den gamla signaturen.
 
 ## Sektioner i index.html (i ordning)
 Topp (`.hero`) → Tjänster (`#tjanster`) → Erfarenhet (`#erfarenhet`: Roller + Uppdrag i urval) → Om mig (`#om`) → The Last Mile → Bilder → Kontakt (`#kontakt`) → sidfot
